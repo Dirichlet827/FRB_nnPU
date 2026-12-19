@@ -1,0 +1,5 @@
+# Paper replay, corrected replay, physical audit and plots. Tested with Python 3.12.
+numpy==1.26.4
+pandas==2.2.2
+scipy==1.13.1
+matplotlib==3.8.4
