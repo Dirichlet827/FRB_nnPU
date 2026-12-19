@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "Please cite the paper and the CHIME/FRB data releases listed in data/README.md."
+title: "Reproducing CHIME/FRB classification with nnPU learning"
+type: software
+authors:
+  - family-names: Tang
+    given-names: Li
+    orcid: "https://orcid.org/0000-0002-0816-7740"
+  - family-names: Liu
+    given-names: Liang
+    orcid: "https://orcid.org/0009-0003-0004-6228"
+preferred-citation:
+  type: article
+  authors:
+    - family-names: Tang
+      given-names: Li
+    - family-names: Liu
+      given-names: Liang
+  title: "Classification of the CHIME Fast Radio Bursts with Semisupervised Method"
+  journal: "The Astrophysical Journal"
+  volume: 1000
+  start: 181
+  year: 2026
+  doi: "10.3847/1538-4357/ae4de6"

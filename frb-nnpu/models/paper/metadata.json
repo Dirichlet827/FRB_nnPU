@@ -1,0 +1,12 @@
+{
+  "source_checkpoint": "frb_nnpu_model_five_parameters_epoch5000_pi0.1_2",
+  "source_prior": "five_parameters_epoch5000_pi0.1_2.txt",
+  "source_tensorflow": "2.10.0",
+  "pi_initial": 0.1,
+  "pi_final": 0.4669872224330902,
+  "epochs_requested": 5000,
+  "epochs_run": null,
+  "seed": null,
+  "tau_recorded_for_run": null,
+  "features": ["width_ms", "log_energy", "log_luminosity", "log_tb", "q"]
+}

@@ -1,0 +1,27 @@
+{
+  "mode": "paper",
+  "seed": 20261218,
+  "epochs_requested": 5000,
+  "epochs_run": 5000,
+  "pi_initial": 0.1,
+  "pi_final": 0.48630478978157043,
+  "loss_final": 0.0294334813952446,
+  "loss_threshold": 0.001,
+  "tau": 0.6,
+  "penalty_weight": 1,
+  "learning_rate": 0.001,
+  "batch_size": 18,
+  "shuffle_buffer": 100,
+  "optimizer": "Adam",
+  "steps": 15000,
+  "features": [
+    "width_ms",
+    "log_energy",
+    "log_luminosity",
+    "log_tb",
+    "q"
+  ],
+  "tensorflow": "2.11.0",
+  "numpy": "1.21.6",
+  "python": "3.7.16"
+}
